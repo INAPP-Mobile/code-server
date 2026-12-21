@@ -1,0 +1,1 @@
+{"PASSWORD":{"description":"The password you will sign in to code-server with. Choose a strong one — anyone with it gets a terminal on this service. Change it later in the service Variables tab and redeploy.","isOptional":false}}
