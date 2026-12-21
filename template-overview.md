@@ -1,6 +1,6 @@
 # Deploy and Host code-server on Railway
 
-[![Deploy on Railway](https://railway.app/button.svg)](https://railway.com/deploy/code-server?utm_campaign=code-server)
+[![Deploy on Railway](https://railway.app/button.svg)](https://railway.com/deploy/code-server-6?utm_campaign=code-server)
 
 ![code-server in the browser](https://raw.githubusercontent.com/INAPP-Mobile/code-server/main/assets/screenshot.png)
 

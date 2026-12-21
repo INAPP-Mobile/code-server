@@ -7,7 +7,7 @@ at build time, mounts a persistent volume over your whole home
 directory, and asks for exactly one thing at deploy: the password you
 will sign in with.
 
-[![Deploy on Railway](https://railway.app/button.svg)](https://railway.com/deploy/code-server?utm_campaign=code-server)
+[![Deploy on Railway](https://railway.app/button.svg)](https://railway.com/deploy/code-server-6?utm_campaign=code-server)
 
 ![code-server in the browser](assets/screenshot.png)
 
